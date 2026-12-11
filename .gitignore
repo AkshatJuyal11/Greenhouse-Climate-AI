@@ -1,0 +1,22 @@
+# Node / React Native dependencies (fixes the thousands of warnings)
+node_modules/
+.expo/
+dist/
+build/
+
+# Python / ML virtual environments & cache
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
