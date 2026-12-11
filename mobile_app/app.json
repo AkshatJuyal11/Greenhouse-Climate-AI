@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Greenhouse Climate AI",
+    "slug": "greenhouse-climate-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F291E"
+    },
+    "android": {
+      "package": "com.learnx.greenhouseclimate",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0F291E"
+      },
+      "googleServicesFile": "./google-services.json",
+      "permissions": [
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.VIBRATE"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#10B981",
+          "defaultChannel": "greenhouse-alerts"
+        }
+      ],
+      "expo-asset"
+    ],
+    "extra": {
+      "defaultApiUrl": "http://10.0.2.2:8000",
+      "androidNotificationChannel": {
+        "id": "greenhouse-alerts",
+        "name": "Greenhouse Climate Alerts",
+        "importance": "MAX"
+      }
+    }
+  }
+}

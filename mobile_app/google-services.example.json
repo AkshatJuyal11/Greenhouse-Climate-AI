@@ -1,0 +1,23 @@
+{
+  "_comment": "Placeholder Firebase configuration for standalone Android EAS/prebuild FCM push builds. Replace with your Firebase Console google-services.json.",
+  "project_info": {
+    "project_number": "000000000000",
+    "project_id": "greenhouse-climate-placeholder"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:000000000000:android:0000000000000000",
+        "android_client_info": {
+          "package_name": "com.learnx.greenhouseclimate"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "REPLACE_WITH_FIREBASE_ANDROID_API_KEY"
+        }
+      ]
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,92 @@
+{
+  "feature_columns": [
+    "hour_sin",
+    "hour_cos",
+    "temperature",
+    "humidity",
+    "soil_moisture",
+    "light",
+    "temperature_lag_1",
+    "temperature_lag_2",
+    "temperature_lag_3",
+    "temperature_lag_6",
+    "temperature_roll_mean_6",
+    "temperature_delta_3",
+    "humidity_lag_1",
+    "humidity_lag_2",
+    "humidity_lag_3",
+    "humidity_lag_6",
+    "humidity_roll_mean_6",
+    "humidity_delta_3",
+    "soil_moisture_lag_1",
+    "soil_moisture_lag_2",
+    "soil_moisture_lag_3",
+    "soil_moisture_lag_6",
+    "soil_moisture_roll_mean_6",
+    "soil_moisture_delta_3",
+    "light_lag_1",
+    "light_lag_2",
+    "light_lag_3",
+    "light_lag_6",
+    "light_roll_mean_6",
+    "light_delta_3"
+  ],
+  "target_columns": [
+    "temperature",
+    "humidity",
+    "soil_moisture"
+  ],
+  "forecast_horizon_steps": 6,
+  "forecast_horizon_minutes": 60,
+  "seq_len": 12,
+  "scaler_file": "scaler.joblib",
+  "split_sizes": {
+    "train": 3015,
+    "val": 646,
+    "test": 647
+  },
+  "targets": {
+    "temperature": {
+      "model_type": "lstm",
+      "artifact_file": "lstm_temperature.pt",
+      "val_metrics": {
+        "mae": 0.9203,
+        "rmse": 1.2996,
+        "r2": 0.9375
+      },
+      "test_metrics": {
+        "mae": 0.5327,
+        "rmse": 0.6572,
+        "r2": 0.9808
+      }
+    },
+    "humidity": {
+      "model_type": "lstm",
+      "artifact_file": "lstm_humidity.pt",
+      "val_metrics": {
+        "mae": 3.1477,
+        "rmse": 4.6161,
+        "r2": 0.8816
+      },
+      "test_metrics": {
+        "mae": 1.5247,
+        "rmse": 1.9476,
+        "r2": 0.9685
+      }
+    },
+    "soil_moisture": {
+      "model_type": "lstm",
+      "artifact_file": "lstm_soil_moisture.pt",
+      "val_metrics": {
+        "mae": 10.768,
+        "rmse": 14.6901,
+        "r2": -0.0492
+      },
+      "test_metrics": {
+        "mae": 2.9225,
+        "rmse": 5.7217,
+        "r2": 0.8232
+      }
+    }
+  }
+}
